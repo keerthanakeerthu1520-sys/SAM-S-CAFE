@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#24170f">
+  <title>SAM'S CAFE | Sip. Snack. Study.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">S</span><span>SAM'S <b>CAFE</b><small>SIP • SNACK • STUDY</small></span></a>
+    <nav><a href="#menu">Menu</a><a href="#about">About</a><button class="cart-pill" id="cartOpen">Cart <span id="cartCount">0</span></button></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">YOUR CAMPUS COFFEE BREAK</p>
+        <h1>Good sips.<br><em>Great</em> breaks.</h1>
+        <p class="hero-text">Your favourite tea, coffee and quick bites — freshly made for the moments between classes.</p>
+        <a class="primary-btn" href="#menu">Explore the menu <span>→</span></a>
+        <div class="hero-note"><span class="dot"></span> Freshly prepared • Student friendly prices</div>
+      </div>
+      <div class="hero-art">
+        <div class="art-circle"></div>
+        <div class="coffee-cup"><div class="coffee"></div><div class="cup-handle"></div><div class="cup-label">SAM'S<br>CAFE</div></div>
+        <div class="floating-tag tag-one">☕ Fresh brews</div>
+        <div class="floating-tag tag-two">♡ Made with care</div>
+      </div>
+    </section>
+
+    <section class="quick-strip">
+      <div><b>01</b><span>Quick pickup</span></div><div><b>02</b><span>Fresh every time</span></div><div><b>03</b><span>Easy campus ordering</span></div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-heading"><div><p class="eyebrow">MADE FOR YOUR BREAK</p><h2>What's on the <em>menu?</em></h2></div><p>Little treats, big refreshment.</p></div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-category="All">All items</button>
+        <button class="filter" data-category="Tea">Tea</button>
+        <button class="filter" data-category="Coffee">Coffee</button>
+        <button class="filter" data-category="Snacks">Snacks</button>
+      </div>
+      <div class="menu-grid" id="menuGrid"></div>
+    </section>
+
+    <section class="campus-banner" id="about">
+      <div><p class="eyebrow">A LITTLE CAMPUS HAPPINESS</p><h2>Pause. Recharge.<br><em>Get back to brilliant.</em></h2><p>From your first lecture to your last assignment, SAM'S CAFE is here for your everyday campus cravings.</p></div>
+      <div class="banner-stamp">S<br><small>GOOD<br>VIBES</small></div>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">S</span><span>SAM'S <b>CAFE</b><small>SIP • SNACK • STUDY</small></span></a><p>Made for campus moments. © <span id="year"></span> SAM'S CAFE</p><a href="admin.html" class="admin-link">Staff / Admin</a></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart">
+    <div class="drawer-head"><div><p class="eyebrow">YOUR ORDER</p><h2>Your cart</h2></div><button class="icon-btn" id="cartClose" aria-label="Close cart">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-bottom"><div class="total-line"><span>Total</span><b id="cartTotal">₹0</b></div><button class="primary-btn full" id="checkoutBtn">Continue to checkout →</button><p class="tiny">Demo ordering website. Orders are saved on this device.</p></div>
+  </aside>
+
+  <div class="modal-wrap" id="checkoutModal">
+    <form class="checkout-modal" id="checkoutForm">
+      <div class="drawer-head"><div><p class="eyebrow">ALMOST THERE</p><h2>Checkout</h2></div><button type="button" class="icon-btn" id="checkoutClose">×</button></div>
+      <label>Your name<input name="name" required placeholder="Enter your name"></label>
+      <label>Phone number<input name="phone" required inputmode="numeric" pattern="[0-9]{10}" placeholder="10-digit mobile number"></label>
+      <label>Pickup note <input name="note" placeholder="e.g. Near the canteen counter (optional)"></label>
+      <div class="total-line checkout-total"><span>Order total</span><b id="checkoutTotal">₹0</b></div>
+      <button class="primary-btn full" type="submit">Place order</button>
+      <p class="tiny">No online payment is connected in this starter version. Pay at the counter.</p>
+    </form>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
